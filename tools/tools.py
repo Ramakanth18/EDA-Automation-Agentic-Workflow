@@ -10,13 +10,7 @@ import matplotlib.pyplot as plt
 import base64
 import logging
 logger = logging.getLogger("tools")
-# try:
-#     from tools import cpptools
-# except ImportError:
-#     logger.exception("Found eroor import cpptools ignoring now")
-# except Exception as e:
-#     logger.exception(f"While handling dynamic module error following exception has occured {e}")
-import pybind11
+
 
 
 
